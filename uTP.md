@@ -13,4 +13,4 @@ This module has a slight different configuration style due to implementation con
             .setConnectionDegradation(new ConnectionDegradation.Builder()
                     .registerDefaultConnectionType(utpModule.getUtpSocketClass(), utpModule.createSocketFactory(), Optional.empty())
                     .build())
-           .build();
+            .build();
